@@ -1,0 +1,4 @@
+import { PageHead } from "@/components/PageUI";
+import { challenges } from "@/lib/data";
+import { Icon } from "@/components/Icon";
+export default function Challenges(){return <><PageHead eyebrow="Practice" title="Contribution Challenges" description="Sharpen real-world skills with guided open-source tasks."><button className="btn">My Progress</button></PageHead><div className="cards-grid">{challenges.map(c=><div className="challenge-card" key={c.title}><div className="challenge-top"><span className="difficulty-tag">{c.difficulty}</span><span className="xp">+{c.xp} XP</span></div><h3>{c.title}</h3><p>{c.desc}</p><div className="challenge-meta"><span><Icon name="clock" size={12}/> {c.time}</span><span>12.4k attempts</span></div><button className="btn primary" style={{width:"100%"}}>Start Challenge <Icon name="right" size={13}/></button></div>)}</div></>}
