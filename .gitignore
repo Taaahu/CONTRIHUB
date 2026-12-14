@@ -1,0 +1,14 @@
+.venv/
+**/.venv/
+**/venv/
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+.env
+.env.*
+!.env.example
+*.pem
+.DS_Store
+/package-lock.json
+/contrihub/agent.py
